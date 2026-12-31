@@ -37,7 +37,7 @@ flowchart LR
 
 ## 上传程序
 
-1. 安装 Arduino IDE 2，在开发板管理器中安装 Espressif Systems 的 **esp32 3.x** 开发包。程序使用 3.x 的 `ledcAttach` 接口，无需额外安装传感器库。
+1. [下载 Arduino IDE 2.3.11（Windows 64 位安装包）](https://github.com/arduino/arduino-ide/releases/download/2.3.11/arduino-ide_2.3.11_Windows_64bit.exe) 并安装，在开发板管理器中安装 Espressif Systems 的 **esp32 3.x** 开发包。程序使用 3.x 的 `ledcAttach` 接口，无需额外安装传感器库。
 2. 将仓库根目录的 `TapDemo.ino` 复制到本地同名草图目录 `TapDemo/TapDemo.ino`，用 Arduino IDE 打开副本。这样可以保留仓库原有目录结构。
 3. 用 USB 数据线连接开发板，点击 **Select Board**，搜索 `ESP32S3`，选择 **ESP32S3 Dev Module**。端口选插入设备后新增的 COM 口，例如 COM3。
 4. 点击 **✓ Verify** 编译，再点击 **→ Upload** 上传。看到 `Done uploading` 后，打开 **Tools → Serial Monitor**，波特率设为 **115200**。
@@ -86,4 +86,9 @@ Ready
 | 有触发日志但喇叭不响 | 检查功放独立电源、音量、AUX 接触和喇叭端子。 |
 | LEDC initialization failed | 先恢复 100 Hz、12 位配置，确认开发板型号和 esp32 开发包版本。 |
 | 串口被占用 | 关闭其他串口监视器或采集脚本，重新选择实际端口。 |
+
+## 📥 资源下载
+
+[点击下载震动版完整资料（ZIP）](https://github.com/dengqiquan/revenger_zaoyingou/raw/refs/heads/main/震动版.zip)
+
 
